@@ -263,6 +263,7 @@
 ### Terminal
 
 - [iTerm 2](https://www.iterm2.com/) - A terminal emulator. [![Open-Source Software][OSS Icon]](https://github.com/gnachman/iTerm2) ![Freeware][Freeware Icon]
+- [Termhint](https://termhint.com/) - IDE-style autocomplete for zsh in 22 Mac terminals and tmux, plus prompt themes, terminal colors and a runtime manager.
 
 
 ### Utilities
